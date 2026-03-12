@@ -1,0 +1,17 @@
+                  
+                  
+┌────────────────┐
+│ 1 Code Finding │
+└────────────────┘
+                                                                           
+  [36m[22m[24m  /lab/Downloads/ExameDesenvolvedorDeTestes/api/Dockerfile[0m
+   ❯❯❱ dockerfile.security.missing-user-entrypoint.missing-user-entrypoint
+          [31m[1m[24m❰❰ Blocking ❱❱[0m
+          By not specifying a USER, a program in the container may run as 'root'. This is a security hazard.
+          If an attacker can control a process running as root, they may have control over the container.   
+          Ensure that the last USER in a Dockerfile is a USER other than 'root'.                            
+          Details: https://sg.run/k281                                                                      
+                                                                                                            
+           ▶▶┆ Autofix ▶ USER non-root ENTRYPOINT ["dotnet", "MinhasFinancas.API.dll"]
+           27┆ ENTRYPOINT ["dotnet", "MinhasFinancas.API.dll"]
+

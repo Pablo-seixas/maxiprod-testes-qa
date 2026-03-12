@@ -1,0 +1,26 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  MinhasFinancas.IntegrationTests -> /home/seixas/Downloads/ExameDesenvolvedorDeTestes/testes/MinhasFinancas.IntegrationTests/bin/Debug/net9.0/MinhasFinancas.IntegrationTests.dll
+Execução de teste para /home/seixas/Downloads/ExameDesenvolvedorDeTestes/testes/MinhasFinancas.IntegrationTests/bin/Debug/net9.0/MinhasFinancas.IntegrationTests.dll (.NETCoreApp,Version=v9.0)
+Versão do VSTest 17.12.0 (x64)
+
+Iniciando execução de teste, espere...
+1 arquivos de teste no total corresponderam ao padrão especificado.
+  Com falha MinhasFinancas.IntegrationTests.ApiIntegrationTests.CriarReceitaParaMenorDeveRetornar400 [367 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   InternalServerError
+  Rastreamento de pilha:
+     at MinhasFinancas.IntegrationTests.ApiIntegrationTests.CriarReceitaParaMenorDeveRetornar400() in /home/seixas/Downloads/ExameDesenvolvedorDeTestes/testes/MinhasFinancas.IntegrationTests/ApiIntegrationTests.cs:line 60
+--- End of stack trace from previous location ---
+  Com falha MinhasFinancas.IntegrationTests.ApiIntegrationTests.GetTransacoesDeveRetornar200 [38 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values differ
+Expected: OK
+Actual:   InternalServerError
+  Rastreamento de pilha:
+     at MinhasFinancas.IntegrationTests.ApiIntegrationTests.GetTransacoesDeveRetornar200() in /home/seixas/Downloads/ExameDesenvolvedorDeTestes/testes/MinhasFinancas.IntegrationTests/ApiIntegrationTests.cs:line 33
+--- End of stack trace from previous location ---
+
+Com falha! – Com falha:     2, Aprovado:     1, Ignorado:     0, Total:     3, Duração: 429 ms - MinhasFinancas.IntegrationTests.dll (net9.0)

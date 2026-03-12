@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  MinhasFinancas.Domain -> /home/seixas/Downloads/ExameDesenvolvedorDeTestes/api/MinhasFinancas.Domain/bin/Debug/net9.0/MinhasFinancas.Domain.dll
+  MinhasFinancas.Application -> /home/seixas/Downloads/ExameDesenvolvedorDeTestes/api/MinhasFinancas.Application/bin/Debug/net9.0/MinhasFinancas.Application.dll
+  MinhasFinancas.UnitTests -> /home/seixas/Downloads/ExameDesenvolvedorDeTestes/testes/MinhasFinancas.UnitTests/bin/Debug/net9.0/MinhasFinancas.UnitTests.dll
+Execução de teste para /home/seixas/Downloads/ExameDesenvolvedorDeTestes/testes/MinhasFinancas.UnitTests/bin/Debug/net9.0/MinhasFinancas.UnitTests.dll (.NETCoreApp,Version=v9.0)
+Versão do VSTest 17.12.0 (x64)
+
+Iniciando execução de teste, espere...
+1 arquivos de teste no total corresponderam ao padrão especificado.
+
+Aprovado!  – Com falha:     0, Aprovado:     5, Ignorado:     0, Total:     5, Duração: 24 ms - MinhasFinancas.UnitTests.dll (net9.0)
